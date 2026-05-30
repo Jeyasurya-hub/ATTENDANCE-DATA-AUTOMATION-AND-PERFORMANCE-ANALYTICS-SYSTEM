@@ -1,0 +1,6 @@
+Student_ID,Name,Total_Classes,Classes_Attended,Percentage,Status
+101,Arun,50,45,90.0,Good
+102,Priya,50,35,70.0,Low Attendance
+103,Rahul,50,48,96.0,Good
+104,Meena,50,30,60.0,Low Attendance
+105,Kavin,50,40,80.0,Good
